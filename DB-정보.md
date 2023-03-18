@@ -12,7 +12,7 @@ CREATE TABLE IF NOT EXISTS user_tb (
     user_password VARCHAR(50) NOT NULL,
     user_name VARCHAR(20) NOT NULL,
     user_nickname VARCHAR(50) NOT NULL,
-    user_gender CHAR(1) NOT NULL
+    user_gender CHAR(1) NOT NULL,
     user_ntrp DECIMAL(2,1) NOT NULL,
     user_photo_path VARCHAR(100) NOT NULL,
     create_dt DATETIME NOT NULL DEFAULT NOW(),
@@ -68,7 +68,7 @@ CREATE TABLE IF NOt EXISTS board_upl_tb(
     create_dt DATETIME NOT NULL,
     use_yn CHAR(1) NOT NULL DEFAULT 'Y',
     PRIMARY KEY (board_upl_idx)
-)
+);
 
 # Club
 DROP TABLE IF EXISTS club_tb;
@@ -131,7 +131,7 @@ CREATE TABLE IF NOt EXISTS club_board_upl_tb(
     create_dt DATETIME NOT NULL,
     use_yn CHAR(1) NOT NULL DEFAULT 'Y',
     PRIMARY KEY (club_board_upl_idx)
-)
+);
 
 # Match
 DROP TABLE IF EXISTS ath_match_tb;
@@ -152,7 +152,7 @@ CREATE TABLE IF NOT EXISTS club_board_join_tb(
     club_board_idx INT NOT NULL,
     user_idx INT NOT NULL,
     create_dt DATETIME NOT NULL DEFAULT NOW(),
-    PRIMARY KEY (ath_match_join_idx)
+    PRIMARY KEY (club_board_join_idx)
 );
 
 
