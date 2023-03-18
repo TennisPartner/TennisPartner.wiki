@@ -47,7 +47,6 @@ CREATE TABLE IF NOT EXISTS board_tb(
     PRIMARY KEY (board_idx)
 );
 
--- 댓글에 대한 ID값을 별도로 생성해서 관리하는게 편할까?
 DROP TABLE IF EXISTS board_reply_tb;
 CREATE TABLE IF NOT EXISTS board_reply_tb(
     board_reply_idx INT NOT NULL,
@@ -113,7 +112,6 @@ CREATE TABLE IF NOT EXISTS club_board_tb(
     PRIMARY KEY (club_board_idx)
 );
 
--- 댓글에 대한 ID값을 별도로 생성해서 관리하는게 편할까?
 DROP TABLE IF EXISTS club_board_reply_tb;
 CREATE TABLE IF NOT EXISTS club_board_reply_tb(
     club_board_reply_idx INT NOT NULL AUTO_INCREMENT,
