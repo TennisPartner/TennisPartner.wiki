@@ -77,7 +77,7 @@ CREATE TABLE IF NOt EXISTS board_upl_tb(
 DROP TABLE IF EXISTS club_tb;
 CREATE TABLE IF NOT EXISTS club_tb(
     club_idx INT NOT NULL AUTO_INCREMENT,
-    club_nm VARCHAR(20),
+    club_name VARCHAR(20),
     club_info TEXT NOT NULL,
     club_city VARCHAR(20) NOT NULL,
     club_county VARCHAR(20) NOT NULL,
