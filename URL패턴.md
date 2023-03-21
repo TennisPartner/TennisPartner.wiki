@@ -26,10 +26,10 @@ Club | /login/api/clubs/{clubIdx:long}/join | PATCH | O | 클럽 탈퇴 |  
 ClubBoard | /login/api/clubs/{clubIdx:long}/boards | GET | O | 클럽 게시물 리스트 |  
 ClubBoard | /login/api/clubs/{clubIdx:long}/boards | POST | O | 클럽 게시물 등록 |  
 ClubBoard | /login/api/clubs/{clubIdx:long}/boards/{clubBoardIdx:long} | PATCH | O | 클럽 게시물 등록 및 비활성 |  
-ClubBoardReply | /login/api/clubs/{clubIdx:long}</br>/boards/{clubBoardIdx:long} | GET | O | 클럽 게시물 댓글 리스트 |  
-ClubBoardReply | /login/api/clubs/{clubIdx:long}</br>/boards/{clubBoardIdx:long}/replys | POST | O | 클럽 게시물 댓글 등록 |  
-ClubBoardReply | /login/api/clubs/{clubIdx:long}</br>/boards/{clubBoardIdx:long}/replys/{clubBoardReplyIdx:long} | PUT | O | 클럽 게시물 댓글 수정 |  
-ClubBoardReply | /login/api/clubs/{clubIdx:long}</br>/boards/{clubBoardIdx:long}/replys/{clubBoardReplyIdx:long} | DELETE | O | 클렙 게시물 댓글 삭제 |  
+ClubBoardReply | /login/api/clubs/{clubIdx:long}/boards/{clubBoardIdx:long} | GET | O | 클럽 게시물 댓글 리스트 |  
+ClubBoardReply | /login/api/clubs/{clubIdx:long}/boards/{clubBoardIdx:long}/replys | POST | O | 클럽 게시물 댓글 등록 |  
+ClubBoardReply | /login/api/clubs/{clubIdx:long}/boards/{clubBoardIdx:long}/replys/{clubBoardReplyIdx:long} | PUT | O | 클럽 게시물 댓글 수정 |  
+ClubBoardReply | /login/api/clubs/{clubIdx:long}/boards/{clubBoardIdx:long}/replys/{clubBoardReplyIdx:long} | DELETE | O | 클렙 게시물 댓글 삭제 |  
 Match | /api/matchs | POST | X | 비로그인 매칭 |  
 Match | /login/api/users/{userIdx:long}/matchs | GET | O | 마이페이지 매칭 히스토리 |  
 Match | /login/api/users/{userIdx:long}/matchs | POST | O | 매칭 등록 |  
