@@ -4,6 +4,9 @@
 * PW : !mgrsol123
 * Port : 3306
 
+# ERD 경로
+https://drive.google.com/file/d/1ckzDiR668b0OE0vOnkH1k9weeyt0-8YQ/view?usp=sharing
+
 # User
 DROP TABLE IF EXISTS user_tb;
 CREATE TABLE IF NOT EXISTS user_tb (
@@ -76,7 +79,8 @@ CREATE TABLE IF NOT EXISTS club_tb(
     club_idx INT NOT NULL AUTO_INCREMENT,
     club_nm VARCHAR(20),
     club_info TEXT NOT NULL,
-    club_location VARCHAR(20) NOT NULL,
+    club_city VARCHAR(20) NOT NULL,
+    club_county VARCHAR(20) NOT NULL,
     create_dt DATETIME NOT NULL DEFAULT NOW(),
     update_dt DATETIME NOT NULL DEFAULT NOW(),
     use_yn CHAR(1) NOT NULL DEFAULT 'Y',
