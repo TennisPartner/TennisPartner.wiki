@@ -12,7 +12,7 @@ DROP TABLE IF EXISTS user_tb;
 CREATE TABLE IF NOT EXISTS user_tb (
     user_idx INT NOT NULL AUTO_INCREMENT,
     user_id VARCHAR(20) NOT NULL UNIQUE,
-    user_password VARCHAR(50) NOT NULL,
+    user_password VARCHAR(200) NOT NULL,
     user_name VARCHAR(20) NOT NULL,
     user_nickname VARCHAR(50) NOT NULL,
     user_gender CHAR(1) NOT NULL,
