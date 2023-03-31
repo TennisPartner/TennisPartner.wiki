@@ -1,4 +1,4 @@
-# Redis 설치방법
--
+# Redis 설치방법(Docker 버전)
+- Docker 설치
 
 # Dockerfile
