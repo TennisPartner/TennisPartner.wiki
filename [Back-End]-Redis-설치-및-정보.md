@@ -1,1 +1,4 @@
-# Redis 정보
+# Redis 설치방법
+-
+
+# Dockerfile
