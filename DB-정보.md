@@ -14,12 +14,12 @@ CREATE TABLE IF NOT EXISTS user_tb (
     user_id VARCHAR(20) NOT NULL UNIQUE,
     user_password VARCHAR(200) NOT NULL,
     user_name VARCHAR(20) NOT NULL,
-    user_nickname VARCHAR(50) NOT NULL,
-    user_gender CHAR(1) NOT NULL,
-    user_ntrp DECIMAL(2,1) NOT NULL,
-    user_photo_path VARCHAR(100) NOT NULL,
-    create_dt DATETIME NOT NULL DEFAULT NOW(),
-    update_dt DATETIME NOT NULL,
+    user_nickname VARCHAR(50),
+    user_gender CHAR(1),
+    user_ntrp DECIMAL(2,1),
+    user_photo_path VARCHAR(100),
+    create_dt DATETIME DEFAULT NOW(),
+    update_dt DATETIME,
     use_yn CHAR(1) NOT NULL DEFAULT 'Y',
     PRIMARY KEY (user_idx)
 );
