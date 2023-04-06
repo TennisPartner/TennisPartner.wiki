@@ -18,9 +18,9 @@ CREATE TABLE IF NOT EXISTS user_tb (
     user_gender CHAR(1),
     user_ntrp DECIMAL(2,1),
     user_photo_path VARCHAR(100),
-    create_dt DATETIME DEFAULT NOW(),
+    create_dt DATETIME,
     update_dt DATETIME,
-    use_yn CHAR(1) NOT NULL DEFAULT 'Y',
+    use_yn CHAR(1) NOT NULL,
     PRIMARY KEY (user_idx)
 );
 
@@ -29,7 +29,7 @@ DROP TABLE IF EXISTS login_history_tb;
 CREATE TABLE IF NOT EXISTS login_history_tb (
     user_idx INT NOT NULL AUTO_INCREMENT,
     ip_address VARCHAR(16) NOT NULL,
-    create_dt DATETIME NOT NULL DEFAULT NOW(),
+    create_dt DATETIME NOT NULL,
     PRIMARY KEY (user_idx, ip_address, create_dt)
 );
 
@@ -42,11 +42,10 @@ CREATE TABLE IF NOT EXISTS board_tb(
     board_contents TEXT NOT NULL,
     board_type CHAR(2) NOT NULL,
     wanted_cnt INT,
-    wanted_comp CHAR(1) NOT NULL DEFAULT 'N',
     upload_file_path TEXT,
-    create_dt DATETIME NOT NULL DEFAULT NOW(),
-    update_dt DATETIME NOT NULL DEFAULT NOW(),
-    use_yn CHAR(1) NOT NULL DEFAULT 'Y',
+    create_dt DATETIME NOT NULL,
+    update_dt DATETIME NOT NULL,
+    use_yn CHAR(1) NOT NULL,
     PRIMARY KEY (board_idx)
 );
 
@@ -56,9 +55,9 @@ CREATE TABLE IF NOT EXISTS board_reply_tb(
     board_idx INT NOT NULL,
     writer_idx INT NOT NULL,
     reply_contents TEXT NOT NULL,
-    create_dt DATETIME NOT NULL DEFAULT NOW(),
-    update_dt DATETIME NOT NULL DEFAULT NOW(),
-    use_yn CHAR(1) NOT NULL DEFAULT 'Y',
+    create_dt DATETIME NOT NULL,
+    update_dt DATETIME NOT NULL,
+    use_yn CHAR(1) NOT NULL,
     PRIMARY KEY (board_reply_idx)
 );
 
@@ -69,7 +68,7 @@ CREATE TABLE IF NOt EXISTS board_upl_tb(
     board_idx INT NOT NULL,
     upl_path VARCHAR(200) NOT NULL,
     create_dt DATETIME NOT NULL,
-    use_yn CHAR(1) NOT NULL DEFAULT 'Y',
+    use_yn CHAR(1) NOT NULL,
     PRIMARY KEY (board_upl_idx)
 );
 
@@ -81,9 +80,9 @@ CREATE TABLE IF NOT EXISTS club_tb(
     club_info TEXT NOT NULL,
     club_city VARCHAR(20) NOT NULL,
     club_county VARCHAR(20) NOT NULL,
-    create_dt DATETIME NOT NULL DEFAULT NOW(),
-    update_dt DATETIME NOT NULL DEFAULT NOW(),
-    use_yn CHAR(1) NOT NULL DEFAULT 'Y',
+    create_dt DATETIME NOT NULL,
+    update_dt DATETIME NOT NULL,
+    use_yn CHAR(1) NOT NULL,
     PRIMARY KEY (club_idx)
 );
 
@@ -94,9 +93,9 @@ CREATE TABLE IF NOT EXISTS club_join_tb(
     club_idx INT NOT NULL,
     user_idx INT NOT NULL,
     club_grade VARCHAR(20) NOT NULL DEFAULT 'COMMON',
-    create_dt DATETIME NOT NULL DEFAULT NOW(),
-    update_dt DATETIME NOT NULL DEFAULT NOW(),
-    use_yn CHAR(1) NOT NULL DEFAULT 'Y',
+    create_dt DATETIME NOT NULL,
+    update_dt DATETIME NOT NULL,
+    use_yn CHAR(1) NOT NULL,
     PRIMARY KEY (club_join_idx)
 );
 
@@ -110,9 +109,9 @@ CREATE TABLE IF NOT EXISTS club_board_tb(
     club_board_contents TEXT NOT NULL,
     wanted_cnt INT,
     meet_dt DATETIME,
-    create_dt DATETIME NOT NULL DEFAULT NOW(),
-    update_dt DATETIME NOT NULL DEFAULT NOW(),
-    use_yn CHAR(1) NOT NULL DEFAULT 'Y',
+    create_dt DATETIME NOT NUL,
+    update_dt DATETIME NOT NULL,
+    use_yn CHAR(1) NOT NULL,
     PRIMARY KEY (club_board_idx)
 );
 
@@ -122,8 +121,8 @@ CREATE TABLE IF NOT EXISTS club_board_reply_tb(
     board_idx INT NOT NULL,
     writer_idx INT NOT NULL,
     reply_contents TEXT NOT NULL,
-    create_dt DATETIME NOT NULL DEFAULT NOW(),
-    update_dt DATETIME NOT NULL DEFAULT NOW(),
+    create_dt DATETIME NOT NULL,
+    update_dt DATETIME NOT NULL,
     PRIMARY KEY (club_board_reply_idx)
 );
 
@@ -133,7 +132,7 @@ CREATE TABLE IF NOt EXISTS club_board_upl_tb(
     club_board_idx INT NOT NULL,
     upl_path VARCHAR(200) NOT NULL,
     create_dt DATETIME NOT NULL,
-    use_yn CHAR(1) NOT NULL DEFAULT 'Y',
+    use_yn CHAR(1) NOT NULL,
     PRIMARY KEY (club_board_upl_idx)
 );
 
@@ -146,7 +145,7 @@ CREATE TABLE IF NOT EXISTS ath_match_tb(
     user_cnt INT NOT NULL,
     game_cnt INT NOT NULL,
     court_cnt INT NOT NULL,
-    create_dt DATETIME NOT NULL DEFAULT NOW(),
+    create_dt DATETIME NOT NULL,
     PRIMARY KEY (club_board_idx)
 );
 
@@ -155,7 +154,7 @@ CREATE TABLE IF NOT EXISTS club_board_join_tb(
     club_board_join_idx INT NOT NULL AUTO_INCREMENT,
     club_board_idx INT NOT NULL,
     user_idx INT NOT NULL,
-    create_dt DATETIME NOT NULL DEFAULT NOW(),
+    create_dt DATETIME NOT NULL,
     PRIMARY KEY (club_board_join_idx)
 );
 
