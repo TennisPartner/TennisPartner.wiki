@@ -109,7 +109,7 @@ CREATE TABLE IF NOT EXISTS club_board_tb(
     club_board_contents TEXT NOT NULL,
     wanted_cnt INT,
     meet_dt DATETIME,
-    create_dt DATETIME NOT NUL,
+    create_dt DATETIME NOT NULL,
     update_dt DATETIME NOT NULL,
     use_yn CHAR(1) NOT NULL,
     PRIMARY KEY (club_board_idx)
