@@ -92,7 +92,7 @@ CREATE TABLE IF NOT EXISTS club_join_tb(
     club_join_idx INT NOT NULL AUTO_INCREMENT,
     club_idx INT NOT NULL,
     user_idx INT NOT NULL,
-    club_grade VARCHAR(20) NOT NULL DEFAULT 'COMMON',
+    club_grade VARCHAR(20) NOT NULL,
     create_dt DATETIME NOT NULL,
     update_dt DATETIME NOT NULL,
     use_yn CHAR(1) NOT NULL,
@@ -168,7 +168,7 @@ CREATE TABLE IF NOT EXISTS ath_game_tb(
     guest_idx1 INT NOT NULL,
     guest_idx2 INT,
     court_sequence INT NOT NULL,
-    host_score INT NOT NULL DEFAULT -1,
-    guest_score INT NOT NULL DEFAULT -1,
+    host_score INT NOT NULL,
+    guest_score INT NOT NULL,
     PRIMARY KEY (ath_game_idx)
 );
