@@ -8,7 +8,25 @@
 3. java -jar spring-first-0.0.1-SNAPSHOT.jar
 
 # Redis 설치방법(Docker 버전)
-1. Docker 설치 -> https://www.lainyzine.com/ko/article/a-complete-guide-to-how-to-install-docker-desktop-on-windows-10/
-2. 
+## 참고 사이트
+https://www.lainyzine.com/ko/article/a-complete-guide-to-how-to-install-docker-desktop-on-windows-10/ (도커 설치)
+https://velog.io/@jh5253/Redis-%EC%99%B8%EB%B6%80%EC%A0%91%EA%B7%BC-%ED%97%88%EC%9A%A9Docker (redis 설치)
+
+## 과정
+1. Docker 설치
+2. Dockerfile과 redis.conf를 한 폴더에 모아서 작성
+3. 터미널 실행 후, 저장된 파일들이 있는 폴더로 이동 그리고 docker 이미지 빌드 -> docker build tennis-redis-img .
+4. 이미지 실행 -> docker run -d -P --name tennis-redis tennis-redis-img
+5. 레디스 실행 -> docker exec -it tennis-redis redis-cli
+
+## Dockerfile
+FROM redis:latest
+COPY ["redis.conf","/data/redis.conf"]
+EXPOSE 6379
+ENTRYPOINT ["redis-server","/data/redis.conf"]
+
+## redis.conf
+bind 0.0.0.0
+port 6379
 
 # Dockerfile
