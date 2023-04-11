@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS user_tb (
     user_idx INT NOT NULL AUTO_INCREMENT,
     user_id VARCHAR(20) NOT NULL UNIQUE,
     user_password VARCHAR(200) NOT NULL,
-    user_name VARCHAR(20) NOT NULL,
+    user_name VARCHAR(20),
     user_nickname VARCHAR(50),
     user_gender CHAR(1),
     user_ntrp DECIMAL(2,1),
