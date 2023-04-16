@@ -29,4 +29,6 @@ ENTRYPOINT ["redis-server","/data/redis.conf"]
 bind 0.0.0.0
 port 6379
 
-# Dockerfile
+## application.properties
+spring.redis.host=본인 IP
+spring.redis.port=설정 PORT ex)6379
