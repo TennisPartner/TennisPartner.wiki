@@ -1,7 +1,7 @@
 ### main
 서버 : http://13.125.102.234:8080/
 
-스웨거 : http://13.125.102.234:8080//swagger-ui/index.html#/
+스웨거 : http://13.125.102.234:8080/swagger-ui/index.html#/
 
 프론트 : https://tennis-partner-front-repo.vercel.app/
 
