@@ -31,8 +31,10 @@ bind 0.0.0.0
 port 6379
 
 ## application.properties
-spring.redis.host=본인 IP
-spring.redis.port=설정 PORT ex)6379
+spring.redis.host=본인 PC IP
+spring.redis.port=컨테이너 IP
+![image](https://user-images.githubusercontent.com/84654605/233844380-94329951-2674-4420-a4dc-83b08c32a3ec.png)
 
-## docker ip확인 방법
-터미널 접속 후, docker inspect tennis-redis
+
+## docker 컨테이너 ip확인 방법
+터미널 접속 후, docker inspect 컨테이너명
