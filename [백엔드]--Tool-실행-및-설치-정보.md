@@ -33,6 +33,7 @@ port 6379
 ## application.properties
 spring.redis.host=본인 PC IP
 spring.redis.port=컨테이너 IP
+
 ![image](https://user-images.githubusercontent.com/84654605/233844380-94329951-2674-4420-a4dc-83b08c32a3ec.png)
 
 
