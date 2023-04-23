@@ -33,3 +33,6 @@ port 6379
 ## application.properties
 spring.redis.host=본인 IP
 spring.redis.port=설정 PORT ex)6379
+
+## docker ip확인 방법
+터미널 접속 후, docker inspect tennis-redis
