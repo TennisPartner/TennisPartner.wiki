@@ -15,7 +15,7 @@ https://velog.io/@jh5253/Redis-%EC%99%B8%EB%B6%80%EC%A0%91%EA%B7%BC-%ED%97%88%EC
 ## 과정
 1. Docker 설치
 2. Dockerfile과 redis.conf를 한 폴더에 모아서 작성
-3. 터미널 실행 후, 저장된 파일들이 있는 폴더로 이동 그리고 docker 이미지 빌드 -> docker build tennis-redis-img .
+3. 터미널 실행 후, 저장된 파일들이 있는 폴더로 이동 그리고 docker 이미지 빌드 -> docker build -t tennis-redis-img .
 4. 이미지 실행 -> docker run -d -P --name tennis-redis tennis-redis-img <br>
 docker run -d --name tennis-redis -p 6379:6379 redis -> 이거로 실행함(재학)<br>
 5. 레디스 실행 -> docker exec -it tennis-redis redis-cli
