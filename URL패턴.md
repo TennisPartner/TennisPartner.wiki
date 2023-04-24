@@ -5,8 +5,8 @@ Domain/Entity | URL | Method | 로그인 여부 | 기능 | 비고
 -- | -- | -- | -- | -- | --
 User | /api/join | POST | X | 회원가입 |  
 User | /api/login | POST | X | 로그인 |  
-User | /login/api/users/{userIdx:long} | GET | O | 마이페이지 |  
-User | /login/api/users/{userIdx:long} | PATCH | O | 유저 수정 및 비활성 |  
+User | /login/api/users | GET | O | 마이페이지 |  
+User | /login/api/users | PATCH | O | 유저 수정 및 비활성 |  
 Board | /api/boards | GET | X | 게시물 리스트 |  
 Board | /api/boards/{boardIdx:long} | GET | O | 게시물 조회 |  
 Board | /login/api/boards | POST | O | 게시물 등록 |  
