@@ -10,7 +10,6 @@ https://drive.google.com/file/d/1ckzDiR668b0OE0vOnkH1k9weeyt0-8YQ/view?usp=shari
 # User
 DROP TABLE IF EXISTS user_tb;
 CREATE TABLE IF NOT EXISTS user_tb (
-
     user_idx INT NOT NULL AUTO_INCREMENT,
     user_id VARCHAR(20) NOT NULL UNIQUE,
     user_password VARCHAR(200) NOT NULL,
