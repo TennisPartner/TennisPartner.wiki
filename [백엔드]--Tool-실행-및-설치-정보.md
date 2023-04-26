@@ -1,11 +1,22 @@
 # 서버 구동
-## For Window
+
+## Spring Boot
+### For Window
 1. gradlew bootRun 혹은 ./gradlew bootRun. 현 폴더 위치에 따라 이용
 
-## For MacOS
+### For MacOS
 1. ./gradlew build
 2. cd build/libs
 3. java -jar spring-first-0.0.1-SNAPSHOT.jar
+
+## React
+### For Window
+1. npm 설치 -> 홈페이지에서 다운로드
+2. yarn 설치 -> 터미널에서 npm install --global yarn
+2-1. 설치 오류시 PowerShell 관리자 모드에서 get-ExecutionPolicy RemoteSigned, Set-ExecutionPolicy RemoteSigned 순서대로 입력
+3. yarn 설치 -> 터미널에서 yarn 입력
+4. 프로젝트 실행 -> front 터미널에서 yarn dev입력
+
 
 # Redis 설치방법(Docker 버전)
 ## 참고 사이트
