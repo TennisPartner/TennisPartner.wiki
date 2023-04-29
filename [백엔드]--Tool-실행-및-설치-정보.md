@@ -12,10 +12,13 @@
 ## React
 ### For Window
 1. npm 설치 -> 홈페이지에서 다운로드
+
 2. yarn 설치 -> 터미널에서 npm install --global yarn
 
 2-1. 설치 오류시 PowerShell 관리자 모드에서 get-ExecutionPolicy, Set-ExecutionPolicy RemoteSigned 순서대로 입력
+
 3. yarn 설치 -> 터미널에서 yarn 입력
+
 4. 프로젝트 실행 -> front 터미널에서 yarn dev입력
 
 
