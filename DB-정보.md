@@ -147,7 +147,7 @@ CREATE TABLE IF NOt EXISTS club_board_upl_tb(
 # Match
 DROP TABLE IF EXISTS ath_match_tb;
 CREATE TABLE IF NOT EXISTS ath_match_tb(
-
+    ath_match_idx INT NOT NULL,
     club_board_idx INT NOT NULL,
     owner_idx INT NOT NULL,
     match_type CHAR(1) NOT NULL,
@@ -155,7 +155,7 @@ CREATE TABLE IF NOT EXISTS ath_match_tb(
     game_cnt INT NOT NULL,
     court_cnt INT NOT NULL,
     create_dt DATETIME NOT NULL,
-    PRIMARY KEY (club_board_idx)
+    PRIMARY KEY (ath_match_idx)
 );
 
 DROP TABLE IF EXISTS club_board_join_tb;
