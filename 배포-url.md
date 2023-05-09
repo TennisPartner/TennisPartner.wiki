@@ -1,9 +1,9 @@
 ### main
-서버 : http://13.125.102.234:8080/
+서버 : https://www.tennispartner.online
 
-스웨거 : http://13.125.102.234:8080/swagger-ui/index.html#/
+스웨거 : https://www.tennispartner.online/swagger-ui/index.html#/
 
-프론트 : https://tennis-partner-front-repo.vercel.app/
+프론트 : https://front-deploy-three.vercel.app/
 
 ### dev
 서버 : https://port-0-tennispartner-dev-du3j2blg4j5r2e.sel3.cloudtype.app/
