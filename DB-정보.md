@@ -18,7 +18,7 @@ CREATE TABLE IF NOT EXISTS user_tb (
     user_nickname VARCHAR(50),
     user_gender CHAR(1),
     user_ntrp DECIMAL(2,1),
-    user_photo_path VARCHAR(100),
+    user_photo_path VARCHAR(200),
     user_grade VARCHAR(20) NOT NULL,
     create_dt DATETIME,
     update_dt DATETIME,
