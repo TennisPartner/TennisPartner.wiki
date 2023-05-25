@@ -71,7 +71,6 @@ CREATE TABLE IF NOt EXISTS board_upl_tb(
     board_idx INT NOT NULL,
     upl_path VARCHAR(200) NOT NULL,
     create_dt DATETIME NOT NULL,
-    use_yn CHAR(1) NOT NULL,
     PRIMARY KEY (board_upl_idx)
 );
 
