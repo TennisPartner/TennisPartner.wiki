@@ -8,7 +8,6 @@ User | /api/login | POST | X | 로그인 |  
 User | /login/api/users | GET | O | 마이페이지 |  
 User | /login/api/users | PATCH | O | 유저 수정 및 비활성 |
 User | /api/gen | POST | X | 토큰 재발급 |
-User | /api/users/{encodePath:String} | GET | X | 이미지 조회 |
 Board | /api/boards | GET | X | 게시물 리스트 |  
 Board | /api/boards/{boardIdx:long} | GET | O | 게시물 조회 |  
 Board | /login/api/boards | POST | O | 게시물 등록 |  
@@ -40,4 +39,5 @@ Game | /login/api/games/{matchIdx:long} | GET | O | 게임 조회 |  
 Game | /login/api/games/ | POST | O | 게임 등록 |  
 Game | /login/api/games/ | PATCH | O | 점수 입력 OR 수정 |  
 Game | /login/api/games/{gameIdx:long} | DELETE | O | 게임 삭제 |
+Image | /api/images | GET | X | 이미지 조회 |
 
