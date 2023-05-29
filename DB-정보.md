@@ -18,7 +18,7 @@ CREATE TABLE IF NOT EXISTS user_tb (
     user_nickname VARCHAR(50),
     user_gender CHAR(1),
     user_ntrp DECIMAL(2,1),
-    user_photo_path VARCHAR(200),
+    user_photo_path TEXT,
     user_grade VARCHAR(20) NOT NULL,
     create_dt DATETIME,
     update_dt DATETIME,
@@ -69,7 +69,7 @@ CREATE TABLE IF NOt EXISTS board_upl_tb(
 
     board_upl_idx INT NOT NULL AUTO_INCREMENT,
     board_idx INT NOT NULL,
-    upl_path VARCHAR(200) NOT NULL,
+    upl_path TEXT NOT NULL,
     create_dt DATETIME NOT NULL,
     PRIMARY KEY (board_upl_idx)
 );
