@@ -137,7 +137,7 @@ CREATE TABLE IF NOt EXISTS club_upl_board_tb(
 
     club_upl_board_idx INT NOT NULL AUTO_INCREMENT,
     club_board_idx INT NOT NULL,
-    upl_path VARCHAR(200) NOT NULL,
+    upl_path TEXT NOT NULL,
     create_dt DATETIME NOT NULL,
     use_yn CHAR(1) NOT NULL,
     PRIMARY KEY (club_upl_board_idx)
