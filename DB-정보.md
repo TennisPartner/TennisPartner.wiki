@@ -64,14 +64,14 @@ CREATE TABLE IF NOT EXISTS board_reply_tb(
 );
 
 
-DROP TABLE IF EXISTS board_upl_tb;
-CREATE TABLE IF NOt EXISTS board_upl_tb(
+DROP TABLE IF EXISTS upl_board_tb;
+CREATE TABLE IF NOt EXISTS upl_board_tb(
 
-    board_upl_idx INT NOT NULL AUTO_INCREMENT,
+    upl_board_idx INT NOT NULL AUTO_INCREMENT,
     board_idx INT NOT NULL,
     upl_path TEXT NOT NULL,
     create_dt DATETIME NOT NULL,
-    PRIMARY KEY (board_upl_idx)
+    PRIMARY KEY (upl_board_idx)
 );
 
 # Club
@@ -132,15 +132,15 @@ CREATE TABLE IF NOT EXISTS club_board_reply_tb(
     PRIMARY KEY (club_board_reply_idx)
 );
 
-DROP TABLE IF EXISTS club_board_upl_tb;
-CREATE TABLE IF NOt EXISTS club_board_upl_tb(
+DROP TABLE IF EXISTS club_upl_board_tb;
+CREATE TABLE IF NOt EXISTS club_upl_board_tb(
 
-    club_board_upl_idx INT NOT NULL AUTO_INCREMENT,
+    club_upl_board_idx INT NOT NULL AUTO_INCREMENT,
     club_board_idx INT NOT NULL,
     upl_path VARCHAR(200) NOT NULL,
     create_dt DATETIME NOT NULL,
     use_yn CHAR(1) NOT NULL,
-    PRIMARY KEY (club_board_upl_idx)
+    PRIMARY KEY (club_upl_board_idx)
 );
 
 # Match
